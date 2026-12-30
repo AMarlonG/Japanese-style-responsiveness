@@ -111,3 +111,44 @@ ruby {
         font-size: var(--virtue-size);
     }
 }
+
+/* Entrance: sun, title, virtues one by one, sword. Plays once on load.
+   Each keyframe only describes the start; the end is the normal layout. */
+@media (prefers-reduced-motion: no-preference) {
+    .red-circle,
+    .bushido,
+    .virtues li,
+    .katana {
+        animation: fade-in 1400ms cubic-bezier(0.3, 0.5, 0.3, 1) backwards;
+    }
+
+    .red-circle {
+        animation-name: sunrise;
+        animation-duration: 2000ms;
+    }
+
+    .bushido {
+        animation-delay: 900ms;
+    }
+
+    .virtues li {
+        animation-delay: calc(1200ms + sibling-index() * 180ms);
+    }
+
+    .katana {
+        animation-name: draw-sword;
+        animation-delay: 2700ms;
+    }
+}
+
+@keyframes fade-in {
+    from { opacity: 0; }
+}
+
+@keyframes sunrise {
+    from { opacity: 0; translate: 0 10%; }
+}
+
+@keyframes draw-sword {
+    from { opacity: 0; translate: -6% -6%; }
+}
