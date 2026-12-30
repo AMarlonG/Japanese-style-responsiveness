@@ -1,13 +1,26 @@
-
-
 :root {
-
-/* Colors */
+    /* Colors */
     --bg-clr: #F2F2F0;
+    --card-clr: black;
+    --ink-clr: white;
     --red-circle: #E00C04;
 
-/* Fonts */
+    /* Fonts */
     --ro-font: 'Montserrat', sans-serif;
     --jp-font: 'Noto Serif JP', serif;
 
+    /* Card size: fill the viewport height, never wider than the viewport.
+       Below --card-min the text gets too small, so the page scrolls instead. */
+    --page-margin: 1rem;
+    --card-ratio: 20 / 43;
+    --card-min: 15rem;
+    --card-fit: calc((100svh - 2 * var(--page-margin)) * var(--card-ratio));
+
+    /* Proportions: 1cqw = 1% of the card width.
+       Not cqi: in vertical text the inline axis is the height. */
+    --space: 5cqw;
+    --title-size: 17.5cqw;
+    --virtue-size: 11.5cqw;
+    --ro-size: 3.6cqw;
+    --katana-size: 30cqw;
 }

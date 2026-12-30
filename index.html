@@ -1,64 +1,37 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>The Bushido Code</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat&amp;family=Noto+Serif+JP&amp;display=swap">
     <link rel="stylesheet" href="./css/calc.css">
     <link rel="stylesheet" href="./css/main.css">
 </head>
 <body>
     <main>
-        <header class="grid">
-            <article class="content">
+        <article class="card">
 
-                <section class="content-left">
-                    <div class="red-circle">
-                    </div>
-                    <div class="bushido">
-                        <div class="bushido-jp">武士道</div>
-                        <h1 class="bushido-ro">Bushido</h1>
-                    </div>
-                    <div class="sword">
-                        <img class="katana" src="./assets/katana.svg" alt="Katana Sword">
-                    </div>
-                </section>
+            <div class="emblem">
+                <div class="red-circle"></div>
+                <h1 class="bushido"><ruby lang="ja"><span>武士道</span><rt lang="ja-Latn">Bushido</rt></ruby></h1>
+                <img class="katana" src="./assets/katana.svg" alt="Katana sword" width="112" height="234">
+            </div>
 
-                <section class="content-right">
-                    <div class="virtues">
-                        <h2 class="jp">義</h2>
-                        <p class="ro"> Gi</p>
-                    </div>
-                    <div class="virtues">
-                        <h2 class="jp">禮</h2>
-                        <p class="ro">Rei</p>
-                    </div>
-                    <div class="virtues">
-                        <h2 class="jp">勇</h2>
-                        <p class="ro">Yu</p>
-                    </div>
-                    <div class="virtues">
-                        <h2 class="jp double">名誉</h2>
-                        <p class="ro">Meiyo</p>
-                    </div>
-                    <div class="virtues">
-                        <h2 class="jp">仁</h2>
-                        <p class="ro">Jin</p>
-                    </div>
-                    <div class="virtues">
-                        <h2 class="jp">誠</h2>
-                        <p class="ro">Makoto</p>
-                    </div>
-                    <div class="virtues">
-                        <h2 class="jp double">忠義</h2>
-                        <p class="ro">Chu</p>
-                    </div>
-                </section>
-    
-            </article>
-        </header>
+            <!-- role="list" keeps list semantics in Safari when list-style is none -->
+            <ol class="virtues" role="list" aria-label="The seven virtues">
+                <li><ruby lang="ja"><span>義</span><rt lang="ja-Latn">Gi</rt></ruby></li>
+                <li><ruby lang="ja"><span>禮</span><rt lang="ja-Latn">Rei</rt></ruby></li>
+                <li><ruby lang="ja"><span>勇</span><rt lang="ja-Latn">Yu</rt></ruby></li>
+                <li><ruby lang="ja"><span>名誉</span><rt lang="ja-Latn">Meiyo</rt></ruby></li>
+                <li><ruby lang="ja"><span>仁</span><rt lang="ja-Latn">Jin</rt></ruby></li>
+                <li><ruby lang="ja"><span>誠</span><rt lang="ja-Latn">Makoto</rt></ruby></li>
+                <li><ruby lang="ja"><span>忠義</span><rt lang="ja-Latn">Chu</rt></ruby></li>
+            </ol>
+
+        </article>
     </main>
 </body>
 </html>
